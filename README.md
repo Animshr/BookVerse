@@ -1,4 +1,4 @@
-# AI39A_Group8_-Library-Management-System
+# BOOKVERSE-Library-Management-System
 
 ## Bookverse
 
@@ -92,14 +92,3 @@ BookVerse offers a range of features to enhance the online library experience, i
 <img width="944" height="435" alt="contact" src="https://github.com/user-attachments/assets/261a4680-ddf7-4595-9fec-56fe33c5d612" /><img width="944" height="116" alt="contact" src="https://github.com/user-attachments/assets/5040efec-2219-4f2e-a89f-e8ca026acde2" />
 
 ---
-
-## Contributors
-
-This project was made possible by the hard work and dedication of the following contributors:
-1. Anjana Sharma
-2. Anim Shrestha
-3. Aendawi Baral
-4. Aakriti A.C
-5. Deshantar B.C
-6. Kritesh Maharjan
-
